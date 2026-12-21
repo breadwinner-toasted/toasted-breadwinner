@@ -47,7 +47,7 @@ const config = {
 
   // SEO + social sharing preview
   seo: {
-    siteUrl: 'https://kymgohwq-sketch.github.io/breadwinner', // your live domain, no trailing slash
+    siteUrl: 'https://breadwinner-toasted.github.io/toasted-breadwinner-', // your live domain, no trailing slash
     title: 'Breadwinner ($TOASTED) — Born to chill. Forced to get bread.',
     description:
       'Meet Toasted: an exhausted corporate duck with toast on his head. $TOASTED is a community meme token for everyone who is underpaid, overworked and slightly burnt.',
