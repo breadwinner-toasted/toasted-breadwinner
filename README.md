@@ -48,3 +48,10 @@ src/
 ```
 
 Animations follow the visitor's "reduce motion" setting.
+
+## Deployment (GitHub Pages)
+Live at https://kymgohwq-sketch.github.io/breadwinner/
+
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to the
+`gh-pages` branch. GitHub Pages serves that branch (Settings → Pages → Deploy from a branch → `gh-pages` / root).
+To update the site: edit `src/config.js` (or anything else), commit, push to `main`.
