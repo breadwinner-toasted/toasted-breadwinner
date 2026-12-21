@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply font-body text-ink bg-lime antialiased; overflow-x: hidden; }
+  section[id] { scroll-margin-top: 84px; }
+  h1, h2, h3, .font-display { letter-spacing: 0.01em; }
+  :focus-visible { outline: 4px solid #FF3030; outline-offset: 3px; border-radius: 10px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .marquee-track { animation: none !important; }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-[3px] border-ink px-6 py-3
+      font-display text-lg uppercase tracking-wide shadow-brutal select-none;
+  }
+  .btn-disabled { @apply cursor-not-allowed opacity-75 shadow-brutal-sm; }
+  .card { @apply rounded-[28px] border-[4px] border-ink bg-cream shadow-brutal; }
+  .sticker { @apply inline-block rounded-full border-[3px] border-ink px-3 py-1 font-display text-sm uppercase shadow-brutal-sm; }
+  .outline-text { -webkit-text-stroke: 3px #101010; paint-order: stroke fill; }
+  .h-section { @apply font-display uppercase leading-[0.95] text-[2.6rem] sm:text-6xl lg:text-7xl; }
+}
+
+/* Marquee */
+.marquee-track { animation: marquee 22s linear infinite; }
+.marquee-track.reverse { animation-direction: reverse; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* subtle paper / halftone backgrounds (no gradients as decoration, just dots) */
+.dots { background-image: radial-gradient(#101010 1.3px, transparent 1.4px); background-size: 22px 22px; }
+.dots-faint { background-image: radial-gradient(rgba(16,16,16,.12) 1.4px, transparent 1.5px); background-size: 24px 24px; }
+.wobble-border { border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; }
